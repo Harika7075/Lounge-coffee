@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact — Lounge Coffee</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo"><span class="seal">LC</span>Lounge Coffee</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Creams</a></li>
+    <li><a href="products.html">Flavours</a></li>
+    <li><a href="products.html">Collections</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-icons">
+    <span class="lang-tag">EN</span>
+    <a href="cart.html">🛒 <span class="cart-count">0</span></a>
+    <a href="contact.html" class="signin-btn">Sign In</a>
+  </div>
+</nav>
+<div class="ticker">
+  <div class="ticker-track">
+    <span>☕ FRESH ROASTED WEEKLY</span>
+    <span>🚚 SHIPPED WITHIN 24 HOURS</span>
+    <span>🌱 ETHICALLY SOURCED BEANS</span>
+    <span>🔥 20+ SMALL-BATCH FLAVOURS</span>
+    <span>☕ FRESH ROASTED WEEKLY</span>
+    <span>🚚 SHIPPED WITHIN 24 HOURS</span>
+    <span>🌱 ETHICALLY SOURCED BEANS</span>
+    <span>🔥 20+ SMALL-BATCH FLAVOURS</span>
+  </div>
+</div>
+<div class="signature-cup mini cup-slot-topright">
+  <div class="cup tall cup-gold">
+    <div class="label-small">Coffee Cup</div>
+    <div class="label-main">LOUNHE</div>
+  </div>
+</div>
+
+<section class="section reveal">
+  <span class="kicker">We'd love to hear from you</span>
+  <h2>Get In Touch</h2>
+  <p class="lead">Questions about an order, a flavour, or a partnership? Send us a note.</p>
+
+  <div class="form-box">
+    <form onsubmit="event.preventDefault(); alert('Thanks! We will get back to you soon.'); this.reset();">
+      <label for="name">Name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">☕ Lounge Coffee</div>
+  <div>Rich &amp; aromatic, small-batch roasted.</div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Flavours</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+
+<button class="ai-fab" onclick="toggleChat()">☕</button>
+<div id="ai-chat-panel">
+  <div class="ai-chat-header">
+    <span>AI Barista</span>
+    <span class="close" onclick="toggleChat()">✕</span>
+  </div>
+  <div id="ai-chat-log"></div>
+  <div class="ai-chat-inputrow">
+    <input type="text" id="ai-chat-input" placeholder="Ask me anything...">
+    <button onclick="sendAiMessage()">Send</button>
+  </div>
+</div>
+
+<script src="animations.js"></script>
+<script src="script.js"></script>
+<script src="ai-chat.js"></script>
+</body>
+</html>

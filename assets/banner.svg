@@ -1,0 +1,46 @@
+<svg viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="paper-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#6b4226" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- paper background -->
+  <rect width="1200" height="280" fill="#f7f1e3"/>
+  <rect width="1200" height="280" fill="url(#paper-dots)"/>
+
+  <!-- coffee ring stain -->
+  <circle cx="1040" cy="70" r="90" fill="none" stroke="#c9a063" stroke-width="16" opacity="0.18"/>
+
+  <!-- dashed border -->
+  <rect x="14" y="14" width="1172" height="252" fill="none" stroke="#6b4226" stroke-width="3" stroke-dasharray="10 8" rx="6"/>
+
+  <!-- tape accents -->
+  <rect x="60" y="0" width="70" height="22" fill="#e8d4a8" opacity="0.85" transform="rotate(-4 95 11)"/>
+  <rect x="1060" y="240" width="70" height="22" fill="#e8d4a8" opacity="0.85" transform="rotate(4 1095 251)"/>
+
+  <!-- seal logo -->
+  <circle cx="120" cy="140" r="42" fill="none" stroke="#6b4226" stroke-width="3"/>
+  <text x="120" y="148" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#6b4226" text-anchor="middle">LC</text>
+
+  <!-- main title -->
+  <text x="200" y="120" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#2e2419">Lounge Coffee</text>
+
+  <!-- handwritten tagline -->
+  <text x="202" y="165" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#6b4226">rich &amp; aromatic, brewed slow ☕</text>
+
+  <!-- subtitle -->
+  <text x="202" y="205" font-family="Inter, sans-serif" font-size="15" fill="#5c4a36">A multi-page coffee shop site · HTML · CSS · JavaScript · no frameworks</text>
+
+  <!-- cup illustration -->
+  <g transform="translate(940,150)">
+    <rect x="-10" y="-58" width="92" height="14" rx="6" fill="#2e2419"/>
+    <path d="M -4 -44 L 78 -44 L 68 60 Q 36 78 4 60 Z" fill="#8a5a37"/>
+    <text x="36" y="20" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#f7f1e3" text-anchor="middle">LOUNHE</text>
+  </g>
+
+  <!-- floating beans -->
+  <text x="640" y="60" font-size="22" opacity="0.5">🫘</text>
+  <text x="700" y="220" font-size="20" opacity="0.4">☕</text>
+  <text x="560" y="220" font-size="18" opacity="0.35">🌰</text>
+</svg>

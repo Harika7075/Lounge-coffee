@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flavours — Lounge Coffee</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo"><span class="seal">LC</span>Lounge Coffee</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Creams</a></li>
+    <li><a href="products.html">Flavours</a></li>
+    <li><a href="products.html">Collections</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-icons">
+    <span class="lang-tag">EN</span>
+    <a href="cart.html">🛒 <span class="cart-count">0</span></a>
+    <a href="contact.html" class="signin-btn">Sign In</a>
+  </div>
+</nav>
+<div class="ticker">
+  <div class="ticker-track">
+    <span>☕ FRESH ROASTED WEEKLY</span>
+    <span>🚚 SHIPPED WITHIN 24 HOURS</span>
+    <span>🌱 ETHICALLY SOURCED BEANS</span>
+    <span>🔥 20+ SMALL-BATCH FLAVOURS</span>
+    <span>☕ FRESH ROASTED WEEKLY</span>
+    <span>🚚 SHIPPED WITHIN 24 HOURS</span>
+    <span>🌱 ETHICALLY SOURCED BEANS</span>
+    <span>🔥 20+ SMALL-BATCH FLAVOURS</span>
+  </div>
+</div>
+<div class="signature-cup mini cup-slot-topright">
+  <div class="cup tall cup-gold">
+    <div class="label-small">Coffee Cup</div>
+    <div class="label-main">LOUNHE</div>
+  </div>
+</div>
+
+<section class="section reveal">
+  <span class="kicker">Lot 01 — 06</span>
+  <h2>All Flavours</h2>
+  <p class="lead">20+ roasts and blends, made for every kind of coffee mood.</p>
+  <div class="grid reveal-group">
+
+    <div class="card">
+      <div class="card-img">☕</div>
+      <div class="card-body">
+        <div class="lot">Lot 01</div>
+        <h3>Espresso Blend</h3>
+        <div class="price">₹349</div>
+        <a class="btn" onclick="addToCart('Espresso Blend',349,'☕')">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">🍫</div>
+      <div class="card-body">
+        <div class="lot">Lot 02</div>
+        <h3>Mocha Cream</h3>
+        <div class="price">₹399</div>
+        <a class="btn" onclick="addToCart('Mocha Cream',399,'🍫')">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">🌰</div>
+      <div class="card-body">
+        <div class="lot">Lot 03</div>
+        <h3>Hazelnut Roast</h3>
+        <div class="price">₹379</div>
+        <a class="btn" onclick="addToCart('Hazelnut Roast',379,'🌰')">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">❄️</div>
+      <div class="card-body">
+        <div class="lot">Lot 04</div>
+        <h3>Cold Brew Lounge</h3>
+        <div class="price">₹329</div>
+        <a class="btn" onclick="addToCart('Cold Brew Lounge',329,'❄️')">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">🥥</div>
+      <div class="card-body">
+        <div class="lot">Lot 05</div>
+        <h3>Coconut Latte</h3>
+        <div class="price">₹359</div>
+        <a class="btn" onclick="addToCart('Coconut Latte',359,'🥥')">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">🍮</div>
+      <div class="card-body">
+        <div class="lot">Lot 06</div>
+        <h3>Caramel Brulee</h3>
+        <div class="price">₹389</div>
+        <a class="btn" onclick="addToCart('Caramel Brulee',389,'🍮')">Add to Cart</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">☕ Lounge Coffee</div>
+  <div>Rich &amp; aromatic, small-batch roasted.</div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Flavours</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<button class="ai-fab" onclick="toggleChat()">☕</button>
+<div id="ai-chat-panel">
+  <div class="ai-chat-header">
+    <span>AI Barista</span>
+    <span class="close" onclick="toggleChat()">✕</span>
+  </div>
+  <div id="ai-chat-log"></div>
+  <div class="ai-chat-inputrow">
+    <input type="text" id="ai-chat-input" placeholder="Ask me anything...">
+    <button onclick="sendAiMessage()">Send</button>
+  </div>
+</div>
+
+<script src="animations.js"></script>
+<script src="script.js"></script>
+<script src="ai-chat.js"></script>
+</body>
+</html>
